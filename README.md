@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36970007/README.md)
 hike planner Backend
 серверная часть приложения для планирования туристических походов.
 
